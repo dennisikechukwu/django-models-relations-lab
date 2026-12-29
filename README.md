@@ -19,3 +19,7 @@ For the complete, detailed walkthrough, read:
 python manage.py migrate
 python manage.py runserver
 ```
+
+## Author
+
+Built by [Dennis Ikechukwu](https://github.com/dennisikechukwu) · [dennislab.me](https://www.dennislab.me)
